@@ -1,0 +1,6 @@
+{
+  "name": "Mimette",
+  "description": "An independent editorial food and recipe publication for approachable everyday cooking, weeknight dinners, and seasonal kitchen guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
